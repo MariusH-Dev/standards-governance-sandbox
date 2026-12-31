@@ -1,0 +1,78 @@
+{
+  "scope": "Selected test-runner observations, 16 November 2026. Times in UTC. Actor names describe roles.",
+  "source": "Author's run records. The public pull requests show the reviews and outcomes. Refused requests may be absent from their timelines.",
+  "events": [
+    {
+      "pr": 116,
+      "time": "2026-11-16T15:47:49Z",
+      "actor": "app",
+      "action": "approve",
+      "http": 200,
+      "outcome": "approved"
+    },
+    {
+      "pr": 116,
+      "time": "2026-11-16T15:48:02Z",
+      "actor": "app",
+      "action": "merge",
+      "http": 405,
+      "outcome": "refused"
+    },
+    {
+      "pr": 116,
+      "time": "2026-11-16T15:48:08Z",
+      "actor": "app",
+      "action": "merge",
+      "http": 405,
+      "outcome": "refused"
+    },
+    {
+      "pr": 125,
+      "time": "2026-11-16T16:15:56Z",
+      "actor": "owner",
+      "action": "approve",
+      "http": 200,
+      "outcome": "approved"
+    },
+    {
+      "pr": 125,
+      "time": "2026-11-16T16:16:16Z",
+      "actor": "app",
+      "action": "merge",
+      "http": 405,
+      "outcome": "refused"
+    },
+    {
+      "pr": 125,
+      "time": "2026-11-16T16:16:33Z",
+      "actor": "app",
+      "action": "merge",
+      "http": 405,
+      "outcome": "refused"
+    },
+    {
+      "pr": 125,
+      "time": "2026-11-16T16:17:07Z",
+      "actor": "owner",
+      "action": "merge",
+      "http": 200,
+      "outcome": "merged"
+    },
+    {
+      "pr": 129,
+      "time": "2026-11-16T16:27:06Z",
+      "actor": "app",
+      "action": "approve",
+      "http": 200,
+      "outcome": "approved"
+    },
+    {
+      "pr": 129,
+      "time": "2026-11-16T16:27:28Z",
+      "actor": "owner",
+      "action": "merge",
+      "http": 200,
+      "outcome": "merged"
+    }
+  ]
+}
