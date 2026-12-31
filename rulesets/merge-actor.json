@@ -1,0 +1,25 @@
+{
+  "name": "merge-actor",
+  "source": "https://github.com/MariusH-Dev/standards-governance-sandbox/rules/27382873",
+  "target": "branch",
+  "enforcement": "active",
+  "conditions": {
+    "ref_name": {
+      "exclude": [],
+      "include": [
+        "~DEFAULT_BRANCH"
+      ]
+    }
+  },
+  "exceptions": [
+    {
+      "role": "repository owner",
+      "mode": "pull_request"
+    }
+  ],
+  "rules": [
+    {
+      "type": "update"
+    }
+  ]
+}

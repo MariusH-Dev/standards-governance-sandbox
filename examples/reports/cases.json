@@ -1,0 +1,14 @@
+{
+  "clean": {
+    "processExit": 0,
+    "summary": { "errors": 0, "baselineStale": 0, "advisedExitCode": 0 }
+  },
+  "many": {
+    "processExit": 0,
+    "summary": { "errors": 256, "baselineStale": 0, "advisedExitCode": 256 }
+  },
+  "stale": {
+    "processExit": 0,
+    "summary": { "errors": 0, "baselineStale": 1, "advisedExitCode": 1 }
+  }
+}
